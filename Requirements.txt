@@ -1,0 +1,13 @@
+
+
+# The following are the packages used in the project
+#        pip install -r Requirements.txt
+
+flask >= 2.0.0 # incase you want to know the version number of the libraries currently. You use (>=) sign
+# This can also appy to the other packages bellow:-
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
